@@ -31,6 +31,8 @@ body {
 a {
     text-decoration: none;
     color: inherit;
+    font-weight: bold;
+    
 }
 
 /* Header */
@@ -40,7 +42,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 10%;
-    background-color: var(--dark);
+    background-color: #0B1F3A;
     border-bottom: 1px solid #1e293b;
 
     position: sticky;
